@@ -49,6 +49,9 @@
 **[6.3 FAQ & Troubleshooting](6.3-FAQ-&-Troubleshooting)**  
 
 
+### [Onboarding Checklist](Onboarding-Checklist)
+
+
 ## Contact the Team
 
 **[Contacts](Alumnis-and-Cool-Peoples)**  
