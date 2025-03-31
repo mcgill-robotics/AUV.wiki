@@ -49,6 +49,6 @@
 **[6.3 FAQ & Troubleshooting]()** <br>
 
 
-## Contact
+## Team & Contact
 
-**[Contact List]()**
+**[Contacts]()**
