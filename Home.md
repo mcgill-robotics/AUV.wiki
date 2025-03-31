@@ -65,8 +65,8 @@ Links to the documentation:
 **[6.3 FAQ & Troubleshooting]()** <br>
 
 
-## Contact
+## Contact the Team
 
 To reach out to someone in the AUV Project's team, or to McGill Robotics more generally, consult the contact list page below:
 
-**[Contact List]()**
+**[Contacts]()**
