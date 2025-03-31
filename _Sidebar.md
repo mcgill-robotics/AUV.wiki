@@ -8,7 +8,7 @@
 
 ## Documentation
 
-### [1. Project Overview]()
+### [1. Project Overview](1.-Project-Overview)
  
 **[1.1 Project Mission & Competition Goals]()** <br>
 **[1.2 System Architecture at a Glance]()** <br>
