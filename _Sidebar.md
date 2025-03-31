@@ -16,7 +16,7 @@
 #### [3.2 ROS Packages]()
 #### [3.3 ROS Topics & Services]()
 
-### [4. Learning Resources]()
+## [4. Learning Resources]()
 #### [4.1 Bash]()
 #### [4.2 Git]()
 #### [4.3 Docker]()
