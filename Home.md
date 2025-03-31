@@ -11,8 +11,7 @@ At the top level, here are the key sites & hubs relevant to the AUV Project and 
 **🏠 [Repository Home](..)**  
 **📚 [Wiki Home](.)**  
 **🐳 [Docker Hub](https://hub.docker.com/u/mcgillrobotics)**  
-**🤖 [McGill Robotics Website](https://mcgillrobotics.com)** 
-**🏆[Robosub Competition Tasks](https://robonation.org/app/uploads/sites/4/2025/02/Task-Ideas_RoboSub-2025.pdf)**  
+**🤖 [McGill Robotics Website](https://mcgillrobotics.com)**  
 
 
 ## Documentation
@@ -70,4 +69,4 @@ Links to the documentation:
 
 To reach out to someone in the AUV Project's team, or to McGill Robotics more generally, consult the contact list page below:
 
-**[Contacts](Contacts)**
+**[Contacts](Alumnis-and-Cool-Peoples)**
