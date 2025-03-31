@@ -1,7 +1,7 @@
 # 📚 AUV Wiki 📚
 
 
-## Quick Links
+#### Quick Links
 
 **🏠 [Repository Home](../..)** <br>
 **📚 [Wiki Home](..)** <br>
@@ -52,4 +52,4 @@
 **[6.3 FAQ & Troubleshooting]()** <br>
 
 
-## Team Contacts
+## Contact
