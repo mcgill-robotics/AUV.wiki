@@ -64,6 +64,7 @@ Links to the documentation:
 **[6.2 Team Knowledge](6.2-Team-Knowledge)**  
 **[6.3 FAQ & Troubleshooting](6.3-FAQ-&-Troubleshooting)**  
 
+Once you're done, you can evaluate your confidence on any topic with the **[Onboarding Checklist](Onboarding-Checklist)**.
 
 ## Contact the Team
 
