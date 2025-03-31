@@ -27,7 +27,7 @@
 
 **[3.1 Overview of the ROS Environment]()** <br>
 **[3.2 ROS Packages]()** <br>
-**[3.3 ROS Topics & Services](ROS-Topics-&-Services)** <br>
+**[3.3 ROS Topics & Services](3.3-ROS-Topics-&-Services)** <br>
 
 
 ### [4. Learning Resources]()
