@@ -1,12 +1,9 @@
 # 📚 AUV Wiki 📚
 
-
-#### Quick Links
-
-**🏠 [Repository Home](../..)** <br>
-**📚 [Wiki Home](..)** <br>
+**🏠 [Repository Home](..)** <br>
+**📚 [Wiki Home](.)** <br>
 **🐳 [Docker Hub](https://hub.docker.com/u/mcgillrobotics)** <br>
-**🤖 [McGill Robotics Website](https://mcgillrobotics.com/auv)** <br>
+**🤖 [McGill Robotics Website](https://mcgillrobotics.com)** <br>
 
 
 ## Documentation
@@ -53,3 +50,5 @@
 
 
 ## Contact
+
+**[Contact List]()**
