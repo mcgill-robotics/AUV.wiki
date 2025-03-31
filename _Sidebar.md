@@ -1,3 +1,5 @@
+![McGill Robotics Logo](https://images.squarespace-cdn.com/content/v1/666a5848f64a621de2d8e816/53a1f0c2-56c2-42e1-a322-b3cea1fe13e1/LOGO_McGill-Robotics-black-words-opaque-bkgd.png?format=1500w)
+
 # 📚 AUV Wiki 📚
 
 **🏠 [Repository Home](..)** <br>
@@ -51,4 +53,4 @@
 
 ## Contact
 
-### [Contact List]()
+**[Contact List]()**
