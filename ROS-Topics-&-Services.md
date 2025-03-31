@@ -1,4 +1,4 @@
-# This Page is Under Development
+# 🛠️ This Page is Under Development 🛠️
 
 We are still determining the ROS Topics to be used for this edition of the AUV's software. In the meantime, we provide details on how this page is structured and formatted.
 
@@ -27,7 +27,9 @@ See the first entry below (`/controls/effort`) as an example that meets these re
 Requirements not yet defined.
 
 
-# List of Topics (WIP)
+***
+
+# List of Topics
 
 ## `/controls/effort`
 
@@ -50,4 +52,4 @@ The net force and torque being applied to the AUV by the thrusters.
 | Propulsion | [/propulsion/src/thrust_mapper.py](https://github.com/mcgill-robotics/AUV-2025/blob/noetic/catkin_ws/src/propulsion/src/thrust_mapper.py) |
 
 
-# List of Services (WIP)
+# List of Services
