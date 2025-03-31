@@ -51,7 +51,7 @@ Links to the documentation:
 **[4.1 Learn Bash](4.1-Learn-Bash)**  
 **[4.2 Learn Git](4.2-Learn-Git)**  
 **[4.3 Learn Docker](4.3-Learn-Docker)**  
-**[4.4 Learn ROS](4.4-Learn-ROS)**  
+**[4.4 Learn ROS2](4.4-Learn-ROS2)**  
 **[4.5 In-Project Tutorials](4.5-In-Project-Tutorials)**  
 
 
