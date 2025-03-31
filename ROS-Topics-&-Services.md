@@ -1,4 +1,4 @@
-# 🛠️ This Page is Under Development 🛠️
+# 🚧 This Page is Under Development 🚧
 
 We are still determining the ROS Topics to be used for this edition of the AUV's software. In the meantime, we provide details on how this page is structured and formatted.
 
