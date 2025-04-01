@@ -8,8 +8,8 @@ Below, we provide links to key sites & hubs, this project's documentation, and c
 
 At the top level, here are the key sites & hubs relevant to the AUV Project and the McGill Robotics Team:
 
-**🏠 [Repository Home](..)**  
-**🎮 [Unity Simulation Repo](https://github.com/mcgill-robotics/auv-sim-unity)**  
+**🏠 [AUV Main Repo](..)**  
+**🎮 [AUV Sim Repo](https://github.com/mcgill-robotics/auv-sim-unity)**  
 **📚 [Wiki Home](.)**  
 **🐳 [Docker Hub](https://hub.docker.com/u/mcgillrobotics)**  
 **🤖 [McGill Robotics Website](https://mcgillrobotics.com)**  
