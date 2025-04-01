@@ -69,6 +69,6 @@ Once you're done, you can evaluate your confidence on any topic with the **[Onbo
 
 ## Contact the Team
 
-To reach out to someone in the AUV Project's team, or to McGill Robotics more generally, consult the **[Contacts](Alumnis-and-Cool-Peoples)** page.
+To reach out to someone in the AUV Project's team, or to McGill Robotics more generally, consult the **[contacts](Alumni-and-Cool-Peoples)** page.
 
 
