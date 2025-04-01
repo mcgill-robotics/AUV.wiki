@@ -1,9 +1,11 @@
 # 📚 AUV Wiki 📚
 
-**🏠 [Repository Home](..)**  
+**🏠 [AUV Main Repo](..)**  
+**🎮 [AUV Sim Repo](../../auv-sim-unity)**  
 **📚 [Wiki Home](.)**  
 **🐳 [Docker Hub](https://hub.docker.com/u/mcgillrobotics)**  
 **🤖 [McGill Robotics Website](https://mcgillrobotics.com)**  
+**🏆 [Robosub Competition Tasks](https://robonation.org/app/uploads/sites/4/2025/02/Task-Ideas_RoboSub-2025.pdf)**  
 
 
 ## Documentation
@@ -54,4 +56,4 @@
 
 ## Contact the Team
 
-**[Contacts](Alumnis-and-Cool-Peoples)**  
+**[Alumni-and-Cool-Peoples](Alumni-and-Cool-Peoples)**  
