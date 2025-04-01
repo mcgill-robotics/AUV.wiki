@@ -56,4 +56,4 @@
 
 ## Contact the Team
 
-**[Alumni-and-Cool-Peoples](Alumni-and-Cool-Peoples)**  
+**[Alumni-and-Cool-Peoples](Alumni and Cool Peoples)**  
