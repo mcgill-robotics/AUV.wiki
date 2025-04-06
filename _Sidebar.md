@@ -56,4 +56,4 @@
 
 ## Contact the Team
 
-**[Alumni-and-Cool-Peoples](Alumni and Cool Peoples)**  
+**[Alumni-and-Cool-Peoples](https://github.com/mcgill-robotics/AUV-2026/wiki/Alumni-and-Cool-Peoples)**  
