@@ -8,11 +8,12 @@ Below, we provide links to key sites & hubs, this project's documentation, and c
 
 At the top level, here are the key sites & hubs relevant to the AUV Project and the McGill Robotics Team:
 
-**🏠 [AUV Main Repo](..)**  
+:octocat: **[AUV Main Repo](..)**  
 **🎮 [AUV Sim Repo](https://github.com/mcgill-robotics/auv-sim-unity)**  
-**📚 [Wiki Home](.)**  
+**🏠[Wiki Home](.)**  
 **🐳 [Docker Hub](https://hub.docker.com/u/mcgillrobotics)**  
 **🤖 [McGill Robotics Website](https://mcgillrobotics.com)**  
+**📚 [Google Drive](https://drive.google.com/drive/folders/1sh6Adj1zvvUhXIWZYXjR06So_lHz3J8M?dmr=1&ec=wgc-drive-hero-goto)**  
 **🏆 [Robosub Competition Tasks](https://robonation.org/app/uploads/sites/4/2025/02/Task-Ideas_RoboSub-2025.pdf)** 
 
 ## Documentation
