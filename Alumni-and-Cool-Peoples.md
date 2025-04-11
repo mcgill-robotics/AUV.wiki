@@ -11,5 +11,5 @@ Welcome to the prestigious alumni network of **McGill Robotics**. Below is a lis
 | **Alois Luong** | 📧 [luong.alois@gmail.com](mailto:luong.alois@gmail.com) <br> |  |  |
 | **Jana Pavlasek**| 📧 [jana.pavlasek@polymtl.ca](mailto:jana.pavlasek@polymtl.ca) <br> 🌐 [janapavlasek.com](https://janapavlasek.com/) |AUV software lead 2016-2017  |     Assistant Professor in the Génie informatique & génie logicieldepartment at Polytechnique Montreal  |
 | **Felipe Potenza Fontes**| 📧 [potenza.fontes@gmail.com](mailto:potenza.fontes@gmail.com) |  |    Master's in Autonomous Systems @ Uni of Stuttgart |
-
+| **Russell Buchanan**| 📧 [russell.buchanan@uwaterloo.ca](russell.buchanan@uwaterloo.ca) | AUV PM 2015-2016 |    Professor at UWaterloo in robotics  |
 ---
