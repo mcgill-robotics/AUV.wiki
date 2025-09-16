@@ -12,8 +12,9 @@
 
 ### [1. Project Overview](1.-Project-Overview)
  
-**[1.2 System Architecture at a Glance](1.2-System-Architecture-at-a-Glance)**  
-**[1.3 Key Concepts & Technologies](1.3-Key-Concepts-&-Technologies)**  
+**[1.1 System Architecture at a Glance](1.2-System-Architecture-at-a-Glance)**  
+**[1.2 Key Concepts & Technologies](1.3-Key-Concepts-&-Technologies)**  
+**[1.3 Hardware and Sensor Specs](1.3-Hardware-and-Sensor-Specifications)**  
   
 ### [2. Getting Started](2.-Getting-Started)
 
