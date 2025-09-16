@@ -12,18 +12,14 @@
 
 ### [1. Project Overview](1.-Project-Overview)
  
-**[1.1 Project Mission & Competition Goals](1.1-Project-Mission-&-Competition-Goals)**  
 **[1.2 System Architecture at a Glance](1.2-System-Architecture-at-a-Glance)**  
 **[1.3 Key Concepts & Technologies](1.3-Key-Concepts-&-Technologies)**  
-**[1.4 Repository Guide](1.4-Repository-Guide)**  
-
-
+  
 ### [2. Getting Started](2.-Getting-Started)
 
 **[2.1 Setting up the Development Environment](2.1-Setting-up-the-Development-Environment)**  
 **[2.2 Run Your First Mission](2.2-Run-Your-First-Mission)**  
 **[2.3 Development Workflow](2.3-Development-Workflow)**  
-
 
 ### [3. Technical Architecture](3.-Technical-Architecture)
 
