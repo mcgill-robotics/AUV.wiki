@@ -22,12 +22,9 @@
 **[2.2 Run Your First Mission](2.2-Run-Your-First-Mission)**  
 **[2.3 Development Workflow](2.3-Development-Workflow)**  
 
-### [3. Technical Architecture](3.-Technical-Architecture)
-
-**[3.1 Overview of the ROS Environment](3.1-Overview-of-the-ROS-Environment)**  
-**[3.2 ROS Packages](3.2-ROS-Packages)**  
-**[3.3 ROS Topics & Services](3.3-ROS-Topics-&-Services)**  
-
+### [3. Packages](3.-Packages)
+ 
+**[3.1 Vision](3.1-Vision)**  
 
 ### [4. Learning Resources](4.-Learning-Resources)
 
