@@ -41,7 +41,7 @@
 ### [6. Maintenance & Best Practices](6.-Maintenance-&-Best-Practices)
 
 **[6.1 Project Maintenance](6.1-Project-Maintenance)**  
-**[6.2 Team Knowledge](6.2-Team-Knowledge)**  
+**[6.2 Pooltest Procedure](6.2-Pooltest Procedure)**  
 **[6.3 FAQ & Troubleshooting](6.3-FAQ-&-Troubleshooting)**  
 
 
