@@ -8,9 +8,10 @@ Below, we provide links to key sites & hubs, this project's documentation, and c
 
 At the top level, here are the key sites & hubs relevant to the AUV Project and the McGill Robotics Team:
 
-:octocat: **[AUV Main Repo](..)**  
+:octocat: **[AUV Software Repo](..)**  
 **🎮 [AUV Sim Repo](https://github.com/mcgill-robotics/auv-sim-unity)**  
-**🏠[Wiki Home](.)**  
+**📟 [AUV Embedded Repo](https://github.com/mcgill-robotics/auv-embedded-2026)**<br>
+**🏠 [Wiki Home](.)**  
 **🐳 [Docker Hub](https://hub.docker.com/u/mcgillrobotics)**  
 **🤖 [McGill Robotics Website](https://mcgillrobotics.com)**  
 **📚 [Google Drive 2025-2026](https://drive.google.com/drive/folders/1ssgGGlErdilqhzs-7ZQZftN5BSdJ1cGw)**  
@@ -22,6 +23,8 @@ At the top level, here are the key sites & hubs relevant to the AUV Project and 
 For those looking for an in depth guide to this project, our documentation offers information about every part of the Project: what we compete in, the technologies we use, how to contribute to the project, etc..
 
 The documentation comprises six sections, designed to flow naturally from start to end. We build up from a basic overview and motivation, to how you can start contributing, followed by a technical breakdown, and then offering additional key resources for learning, competition details and project maintenance.
+
+The AUV Embedded Repo is managed by AUV Elec and contains the firmware for MCUs and a Wiki related to system hardware. Please be aware of it and coordinate any changes accordingly.
 
 > **As part of the onboarding process, <u>new members should go through the entire documentation at least once</u>, and are encouraged to regularly refer back to it along with asking questions to more seasoned members in order to gain a deep understanding of the project.**
 
