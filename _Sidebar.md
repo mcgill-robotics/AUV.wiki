@@ -2,6 +2,7 @@
 
 **🏠 [AUV Main Repo](..)**  
 **🎮 [AUV Sim Repo](../../auv-sim-unity)**  
+**📟 [AUV Embedded Repo](https://github.com/mcgill-robotics/auv-embedded-2026)**<br>
 **📚 [Wiki Home](.)**  
 **🐳 [Docker Hub](https://hub.docker.com/u/mcgillrobotics)**  
 **🤖 [McGill Robotics Website](https://mcgillrobotics.com)**  
