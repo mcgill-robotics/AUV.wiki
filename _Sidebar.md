@@ -44,6 +44,7 @@
 **[6.1 Project Maintenance](6.1-Project-Maintenance)**  
 **[6.2 Pooltest Procedure](6.2-Pooltest-Procedure)**  
 **[6.3 FAQ & Troubleshooting](6.3-FAQ-&-Troubleshooting)**  
+**[6.4 Environment Variables](Environment Variables)**  
 
 
 ### [Onboarding Checklist](Onboarding-Checklist)
