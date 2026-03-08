@@ -13,4 +13,5 @@ Welcome to the prestigious alumni network of **McGill Robotics**. Below is a lis
 | **Felipe Potenza Fontes**| 📧 [potenza.fontes@gmail.com](mailto:potenza.fontes@gmail.com) |  |    Master's in Autonomous Systems @ Uni of Stuttgart |
 | **Russell Buchanan**| 📧 [russell.buchanan@uwaterloo.ca](russell.buchanan@uwaterloo.ca) | AUV PM 2015-2016 |    Professor at UWaterloo in robotics  |
 | **Lara Landauro**| 📧 [lara.landauro@gmail.com](lara.landauro@gmail.com) | AUV Software 2025 - Computer Vision, Image Annotation & Image Enhancements, ROS |  |
+| **Tancrède Lamort de Gail** | 📧 [tancredelg@proton.me](tancredelg@proton.me) | AUV software 2024-25 - simulation | MSc Robotics @ EPFL |
 ---
