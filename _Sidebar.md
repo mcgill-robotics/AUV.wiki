@@ -41,10 +41,10 @@
 
 ### [6. Maintenance & Best Practices](6.-Maintenance-&-Best-Practices)
 
-**[6.1 Project Maintenance](6.1-Project-Maintenance)**  
-**[6.2 Pooltest Procedure](6.2-Pooltest-Procedure)**  
-**[6.3 Software Tests](6.3-Software-Tests)**
-**[6.4 FAQ & Troubleshooting](6.4-FAQ-&-Troubleshooting)**  
+**[6.1 Project Maintenance](6.1-Project-Maintenance)**  \
+**[6.2 Pooltest Procedure](6.2-Pooltest-Procedure)**  \
+**[6.3 Software Tests](6.3-Software-Tests)** \
+**[6.4 FAQ & Troubleshooting](6.4-FAQ-&-Troubleshooting)**  \
 **[6.5 Environment Variables](Environment Variables)**  
 
 
