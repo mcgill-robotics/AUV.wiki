@@ -20,7 +20,7 @@ At the top level, here are the key sites & hubs relevant to the AUV Project and 
 
 ## Documentation
 
-For those looking for an in depth guide to this project, our documentation offers information about every part of the Project: what we compete in, the technologies we use, how to contribute to the project, etc..
+For those looking for an in depth guide to this project, our documentation offers information about every part of the Project: what we compete in, the technologies we use, how to contribute to the project, etc...
 
 The documentation comprises six sections, designed to flow naturally from start to end. We build up from a basic overview and motivation, to how you can start contributing, followed by a technical breakdown, and then offering additional key resources for learning, competition details and project maintenance.
 
